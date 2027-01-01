@@ -4,6 +4,8 @@ A single-file, right-to-left Arabic homepage in Cairo. Open `index.html` by doub
 
 ## Add the product screenshot first
 
+
+
     python3 add-screenshot.py              # downloads the Arabic dashboard from staging
     python3 add-screenshot.py my-shot.png  # or embed your own
 
